@@ -507,3 +507,4 @@ app.listen(PORT, () => {
   console.log(`📡 GET  /api/qr                         (needs x-api-key header)`);
   console.log(`📡 GET  /api/sessions                   (needs x-api-key header)`);
 });
+
