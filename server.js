@@ -52,8 +52,8 @@ function requireApiKey(req, res, next) {
 app.use('/api', requireApiKey);
 
 const DEFAULTS = {
-  OWNER_NAME: process.env.OWNER_NAME || "𝐍ɪᴍᴇꜱʜ 𝐌ɪʜɪʀᴀɴɢᴀ",
-  BOT_NAME: process.env.BOT_NAME || "𝐒ᴀᴋᴜʀᴀ 𝐗ᴅ 𝐖ʜᴀᴛꜱᴀᴘᴘ 𝐌ɪɴɪ 𝐁ᴏᴛ",
+  OWNER_NAME: process.env.OWNER_NAME || "Thihina Anuhas",
+  BOT_NAME: process.env.BOT_NAME || "Anu Md",
   OWNER_FROM: process.env.OWNER_FROM || "Sri Lanka",
   OWNER_AGE: process.env.OWNER_AGE || "+99",
   PRIFIX: process.env.PRIFIX || ".",
@@ -79,7 +79,7 @@ const DEFAULTS = {
   AUTO_VOICE: "false",
   AUTO_MSG: "false",
   AUTO_BLOCK: "false",
-  ALIVE_MSG: process.env.ALIVE_MSG || "©ᴘᴏᴡᴇʀᴇᴅ ʙʏ ʙʟᴀᴄᴋ ᴄᴀᴛ ᴏꜰᴄ",
+  ALIVE_MSG: process.env.ALIVE_MSG || "©ᴘᴏᴡᴇʀᴇᴅ ʙʏ Kurox Dev",
   BAN: "",
   SUDO: "",
   REACT_USERNAME: "",
