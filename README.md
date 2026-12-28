@@ -6,8 +6,10 @@
 
 <img src="assets/typing.svg" width="900" alt="Typing animation: Hi, I'm Thihina Anuhas."/>
 
+<img src="assets/warp.svg" width="100%" alt="Build. Ship. Repeat."/>
+
 <p>
-<img src="assets/ico-pin.svg" width="22" alt="" align="center"/> <b>Kurunegala, Sri Lanka</b> &nbsp; <img src="assets/ico-school.svg" width="22" alt="" align="center"/> <b>Mayurapada Central College</b> &nbsp; <img src="assets/ico-spark.svg" width="22" alt="" align="center"/> <b>KuroX Admin</b>
+<img src="assets/ico-pin.svg" width="22" alt="" align="center"/> <b>Kurunegala, Sri Lanka</b> &nbsp; <img src="assets/ico-school.svg" width="22" alt="" align="center"/> <b>Mayurapada Central College</b> &nbsp; <img src="assets/ico-spark.svg" width="22" alt="" align="center"/> <b>KuroX Admin</b> &nbsp; <img src="assets/ico-bolt.svg" width="22" alt="" align="center"/> <b>Owner of Anu MD</b>
 </p>
 
 <a href="https://github.com/Thihina"><img src="https://komarev.com/ghpvc/?username=Thihina&style=for-the-badge&color=A78BFA&labelColor=0d1117&label=PROFILE+VIEWS" alt="Profile views"/></a>
@@ -36,6 +38,7 @@ age       : 19 years old
 location  : Kurunegala, Sri Lanka
 school    : Mayurapada Central College
 role      : KuroX Admin
+owner_of  : Anu MD
 website   : anux.site
 learning  : Node.js • React • Python • AI
 asks_me   : Web • Code • KuroX
@@ -50,7 +53,7 @@ asks_me   : Web • Code • KuroX
 </tr>
 </table>
 
-<img src="assets/ico-rocket.svg" width="22" alt="" align="center"/> I'm **Thihina Anuhas**, a 19-year-old developer from **Kurunegala, Sri Lanka**, and an admin at **KuroX**. I like turning ideas into working things on the web.
+<img src="assets/ico-rocket.svg" width="22" alt="" align="center"/> I'm **Thihina Anuhas**, a 19-year-old developer from **Kurunegala, Sri Lanka**, an admin at **KuroX** and the owner of **Anu MD**. I like turning ideas into working things on the web.
 
 <img src="assets/ico-code.svg" width="22" alt="" align="center"/> Find me at **[anux.site](https://anux.site)**. <img src="assets/ico-heart.svg" width="22" alt="" align="center"/> Always happy to learn and collaborate.
 
@@ -59,6 +62,7 @@ asks_me   : Web • Code • KuroX
 <img src="https://img.shields.io/badge/Student_Developer-00F7FF?style=flat-square&labelColor=0d1117"/>
 <img src="https://img.shields.io/badge/App_Builder-A78BFA?style=flat-square&labelColor=0d1117"/>
 <img src="https://img.shields.io/badge/KuroX_Admin-FF4D9D?style=flat-square&labelColor=0d1117"/>
+<img src="https://img.shields.io/badge/Owner_of_Anu_MD-30d158?style=flat-square&labelColor=0d1117"/>
 <img src="https://img.shields.io/badge/Open_Source_Fan-00F7FF?style=flat-square&labelColor=0d1117"/>
 
 </div>
@@ -77,6 +81,8 @@ asks_me   : Web • Code • KuroX
 
 <div align="center">
 <img src="assets/stack.svg" width="100%" alt="Animated marquee of technologies: Go, Python, Node.js, React, Next.js, TypeScript, MongoDB, PostgreSQL, Firebase, Docker and more"/>
+
+<img src="assets/orbit.svg" width="100%" alt="Technologies orbiting a code core"/>
 
 <br/>
 
