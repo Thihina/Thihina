@@ -187,6 +187,6 @@ WhatsApp and Telegram bots, scraper and REST APIs, automation scripts, and full 
 
 <div align="center">
 
-<sub><img src="assets/ico-heart.svg" width="16" alt="" align="center"/> Design and credits: <a href="https://github.com/dnuzi"><b>@DanuZz | MovaNest Tm | Lk</b></a></sub>
+<sub><img src="assets/ico-heart.svg" width="16" alt="" align="center"/> Design and credits: <a href="https://github.com/dnuzi"><b>@Thihina | KUROX DEV | Lk</b></a></sub>
 
 </div>
